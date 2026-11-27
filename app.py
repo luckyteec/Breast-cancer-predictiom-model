@@ -14,7 +14,7 @@ st.title('Breast Cancer Diagnostic Predictor')
 st.write(
     'welcome to L-diagnostic. this is our breast cancer prediction model'
 )
-st.warnning('THIS IS STRICTLY FOR DEMONSTRATION')
+st.warning('THIS IS STRICTLY FOR DEMONSTRATION')
 # 1. Load your saved model and scaler
 model = joblib.load('model.joblib')
 scaler = joblib.load('scaler.joblib')
